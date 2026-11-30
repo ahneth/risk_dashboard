@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "2.0.1",
-    "updatedAt": "2026-11-30T08:02:05.312Z"
+    "updatedAt": "2026-11-30T21:19:13.132Z"
   },
   "vix": [
     {
@@ -3651,6 +3651,12 @@
       "realtime_end": "2026-11-30",
       "date": "2026-11-26",
       "value": "26.8"
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-27",
+      "value": "23.81"
     }
   ],
   "vxn": [
@@ -7295,6 +7301,12 @@
       "realtime_end": "2026-11-30",
       "date": "2026-11-25",
       "value": "38.53"
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-27",
+      "value": "33.34"
     }
   ],
   "nasdaq_dd": [
@@ -14583,6 +14595,18 @@
       "realtime_end": "2026-11-30",
       "date": "2026-11-25",
       "value": "7182.78"
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-26",
+      "value": "."
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-27",
+      "value": "7297.49"
     }
   ],
   "hy_spread": [
@@ -18281,6 +18305,12 @@
       "realtime_end": "2026-11-30",
       "date": "2026-11-26",
       "value": "3.77"
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-27",
+      "value": "3.68"
     }
   ],
   "real_yield": [
@@ -21925,6 +21955,18 @@
       "realtime_end": "2026-11-30",
       "date": "2026-11-25",
       "value": "2.73"
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-26",
+      "value": "."
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-27",
+      "value": "2.79"
     }
   ],
   "usd_index": [
@@ -25551,6 +25593,36 @@
       "realtime_end": "2026-11-30",
       "date": "2026-11-20",
       "value": "123.5978"
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-23",
+      "value": "124.0404"
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-24",
+      "value": "123.9998"
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-25",
+      "value": "124.1034"
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-26",
+      "value": "."
+    },
+    {
+      "realtime_start": "2026-11-30",
+      "realtime_end": "2026-11-30",
+      "date": "2026-11-27",
+      "value": "123.9881"
     }
   ],
   "yield_curve": [
