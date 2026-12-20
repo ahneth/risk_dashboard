@@ -1,15 +1,9 @@
 {
   "_meta": {
     "version": "2.0.1",
-    "updatedAt": "2026-12-19T22:58:03.405Z"
+    "updatedAt": "2026-12-20T04:50:15.275Z"
   },
   "vix": [
-    {
-      "realtime_start": "2026-12-19",
-      "realtime_end": "2026-12-19",
-      "date": "2024-08-19",
-      "value": "14.65"
-    },
     {
       "realtime_start": "2026-12-19",
       "realtime_end": "2026-12-19",
@@ -3663,12 +3657,6 @@
     {
       "realtime_start": "2026-12-19",
       "realtime_end": "2026-12-19",
-      "date": "2024-08-19",
-      "value": "19.93"
-    },
-    {
-      "realtime_start": "2026-12-19",
-      "realtime_end": "2026-12-19",
       "date": "2024-08-20",
       "value": "21.11"
     },
@@ -7313,12 +7301,6 @@
     {
       "realtime_start": "2026-12-19",
       "realtime_end": "2026-12-19",
-      "date": "2024-08-19",
-      "value": "17876.77"
-    },
-    {
-      "realtime_start": "2026-12-19",
-      "realtime_end": "2026-12-19",
       "date": "2024-08-20",
       "value": "17816.94"
     },
@@ -10960,12 +10942,6 @@
     }
   ],
   "sp500_dd": [
-    {
-      "realtime_start": "2026-12-19",
-      "realtime_end": "2026-12-19",
-      "date": "2024-08-19",
-      "value": "5608.25"
-    },
     {
       "realtime_start": "2026-12-19",
       "realtime_end": "2026-12-19",
@@ -14616,12 +14592,6 @@
     }
   ],
   "hy_spread": [
-    {
-      "realtime_start": "2026-12-19",
-      "realtime_end": "2026-12-19",
-      "date": "2024-08-19",
-      "value": "3.21"
-    },
     {
       "realtime_start": "2026-12-19",
       "realtime_end": "2026-12-19",
@@ -18323,12 +18293,6 @@
     {
       "realtime_start": "2026-12-19",
       "realtime_end": "2026-12-19",
-      "date": "2024-08-19",
-      "value": "1.79"
-    },
-    {
-      "realtime_start": "2026-12-19",
-      "realtime_end": "2026-12-19",
       "date": "2024-08-20",
       "value": "1.75"
     },
@@ -21979,12 +21943,6 @@
     {
       "realtime_start": "2026-12-19",
       "realtime_end": "2026-12-19",
-      "date": "2024-08-19",
-      "value": "121.8788"
-    },
-    {
-      "realtime_start": "2026-12-19",
-      "realtime_end": "2026-12-19",
       "date": "2024-08-20",
       "value": "121.7728"
     },
@@ -25608,12 +25566,6 @@
     }
   ],
   "yield_curve": [
-    {
-      "realtime_start": "2026-12-19",
-      "realtime_end": "2026-12-19",
-      "date": "2024-08-19",
-      "value": "-0.2"
-    },
     {
       "realtime_start": "2026-12-19",
       "realtime_end": "2026-12-19",
